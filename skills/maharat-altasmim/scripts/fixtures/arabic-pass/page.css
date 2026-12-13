@@ -1,0 +1,17 @@
+/* Hallmark · shape: Long Document · genre: editorial · theme: Atelier (by request) · job: attend · draw: manual
+ * hero: Statement · nav: edge-aligned · footer: mast · imagery: none · signature: جدول الورشة بخط كبير
+ * axes: light/roman-serif/cool · posture: restrained · contrast: pass · fold: pass · lang: ar · numerals: eastern · calendar: gregorian · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R5 V4 · weakest: S, ربطنا الصفحة بموعد الورشة الحقيقي */
+@import url("./tokens.css");
+@import url("./base.css");
+.nav { display: flex; justify-content: space-between; padding-block: var(--space-lg); }
+.hero { padding-block: var(--space-3xl); }
+.hero p { margin-block-start: var(--space-lg); }
+.btn { display: inline-block; margin-block-start: var(--space-lg); padding-block: var(--space-sm); padding-inline: var(--space-lg); background: var(--color-accent); color: var(--color-accent-ink); text-decoration: none; border-radius: var(--radius-pill); transition: background-color var(--dur-short) var(--ease-out); }
+.btn:hover { background: var(--color-ink); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); }
+section { padding-block: var(--section-gap-s); border-block-start: 1px solid var(--color-rule); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+.footer { padding-block: var(--space-2xl); text-align: start; }
+.btn:active { background: var(--color-ink-2); }
